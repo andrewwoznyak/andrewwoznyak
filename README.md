@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hallo, ich bin Andrew 👋
 
-<!--
-**andrewwoznyak/andrewwoznyak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT-Fachkraft für Systemadministration (IHK, 2026), Schwerpunkt
+Digitalisierung im Gesundheitswesen. Hier dokumentiere ich mein Homelab
+und was ich lerne.
 
-Here are some ideas to get you started:
+## 🛠 Praxis
+- Linux-Server: Debian, Ubuntu
+- Web & Datenbanken: Apache, Nginx, MySQL
+- Virtualisierung: Proxmox, Hyper-V, KVM
+- Monitoring & Backup: Grafana, PRTG, Veeam
+- Skripting: Bash, Python (Grundlagen)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Aktuell lerne ich
+- Git · Ansible · Docker · Kubernetes (k3s)
+- Ziel: RHCSA
+
+## 📜 Zertifikate
+- LPI Linux Essentials
+- Microsoft Azure Fundamentals (AZ-900)
+- IHK-Zertifikat IT-Administrator
+
+## 📫 Kontakt
+- LinkedIn/Xing: <Link einfügen>
